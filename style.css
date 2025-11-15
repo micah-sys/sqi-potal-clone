@@ -1,0 +1,231 @@
+/* Initializing your css */
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* block */
+/* inline */
+/* inline-block - assignment 1 */
+/* display flex */
+/* display grid - assignment 2 */
+.flex-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 150px;
+}
+
+.flex-item1 h1 {
+    font-size: 64px;
+    line-height: 70.4px;
+    font-weight: 700;
+    color: #000E42;
+    padding-bottom: 10px;
+    text-align: left;
+}
+
+.flex-item1 p {
+    line-height: 28.8px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.flex-item1 button {
+    background-color: #00208A;
+    color: #ffffffff;
+    border: none;
+    line-height: 23.8px;
+    margin: 20px 0px 0px 0px;
+    font-size: 14px;
+    padding: 16px 32px;
+    font-weight: 600px;
+    border-radius: 10px;
+}
+
+#face1 {
+    padding: 0 150px;
+    color: #050754;
+    font-size: 19px;
+    margin-top: 20px;
+    font-weight: 100;
+}
+
+#images {
+    display: flex;
+    justify-content: center;   /* centers the images horizontally */
+    gap: 40px;                 /* spacing between images */
+    padding: 30px;             /* padding around the whole row */
+   
+}
+
+#images img {
+    width: 300px;              /* adjust size as needed */
+    padding: 10px;             /* padding inside each image box */
+}
+
+#head1 {
+    display: flex;
+    justify-content: center;   /* centers the images horizontally */
+    gap: 40px;                 /* spacing between images */
+    padding: 30px;             /* padding around the whole row */
+   
+}
+
+#head1 p {
+    width: 300px;              /* adjust size as needed */
+    padding: 10px;             /* padding inside each image box */
+    color: #000e54;
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: -50px;
+}
+
+#head2 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+#head2 p {
+    width: 300px;
+    padding: 10px;
+    color: #666768;
+    font-size: 14px; 
+    font-weight: 500;
+    margin-top: -60px;
+    word-spacing: 1px;
+}
+
+#bot2 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+}
+
+#bot2 p {
+    width: 300px;
+    padding: 10px;
+    color: #26364f;
+    font-size: 19px; 
+    font-weight: 500;
+    margin-top: -60px;
+    word-spacing: 1px;
+    text-decoration: underline 2px;
+    text-underline-offset: 15px;
+}
+
+#headline {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+#headline h4 {
+    width: 300px;
+    padding: 10px;
+}
+
+#line {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+    margin-top: -50px;
+    border-bottom: 1px;
+    position: relative;
+    line-height: 40px;
+}
+
+#line span {
+    width: 300px;
+    padding: 10px;
+    color: #666768;
+}
+
+#mid {
+    padding: 140px;
+    font-size: 25px;
+    font-weight: 100;
+}
+
+#mid h1 {
+    color: #333333;
+    font-weight: 600;
+    margin-top: -20px;
+}
+
+#mid h6 {
+    color: #7a6666;
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+#bro {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 100px;
+}
+
+#bro a {
+    background-color: #d5eaf3;
+    padding: 50px;
+    margin-top: -200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: -700px;
+}
+
+#bro b {
+background-color: #eeefbd;
+    padding: 50px;
+    margin-top: -350px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: -500px;
+    
+}
+
+#bra {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+}
+
+#bra a {
+    background-color: #e0d5c0;
+    padding: 100px;
+    margin-top: 550px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: 300px;
+}
+
+#bra b {
+background-color: #dfd5e8;
+    padding: 50px;
+    margin-top: 350px;  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    margin-bottom: 350px;
+
+}
